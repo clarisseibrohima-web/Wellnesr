@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>⚙️ Paramètres - Wellnest</title>
+
+<!-- Police globale Poppins -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- CSS -->
+<link rel="stylesheet" href="style/style.css">
+<link rel="stylesheet" href="style/theme.css">
+
+<!-- PWA manifest -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#6C63FF">
+</head>
+<body>
+
+<header>
+  <h1>⚙️ Paramètres</h1>
+  <a href="index.html" class="back-btn">⬅️ Retour</a>
+</header>
+
+<main>
+
+  <!-- Apparence -->
+  <section class="carte">
+    <h3>🎨 Apparence</h3>
+    <label for="themeSelect">Thème :</label>
+    <select id="themeSelect">
+      <option value="girlyViolet">💜 Girly Violet</option>
+      <option value="clair">☀️ Clair</option>
+      <option value="jungle">🌿 Jungle</option>
+      <option value="coucherSoleil">🌅 Coucher de soleil</option>
+      <option value="sombre">🌙 Sombre</option>
+    </select>
+  </section>
+
+  <!-- Notifications -->
+  <section class="carte">
+    <h3>🔔 Notifications</h3>
+    <label class="switch">
+      <input type="checkbox" id="notifToggle">
+      <span class="slider round"></span>
+    </label>
+    <span id="notifStatus">Notifications désactivées</span>
+  </section>
+  <button id="testNotif">Tester les notifications</button>
+
+  <!-- Données -->
+  <section class="carte">
+    <h3>💾 Données</h3>
+    <button id="resetApp" class="btn-init">🔥 Réinitialiser toutes les données</button>
+  </section>
+
+  <!-- À propos -->
+  <section class="carte">
+    <h3>ℹ️ À propos</h3>
+    <p><strong>Wellnest</strong></p>
+    <p>Version 1.0</p>
+    <p class="motivation">Prendre soin de soi, sans pression 🌿</p>
+  </section>
+
+</main>
+
+<!-- Scripts à la fin, dans cet ordre -->
+<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-messaging-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/parametres.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

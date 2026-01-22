@@ -1,0 +1,164 @@
+/* ===============================
+   NAVIGATION CHEVEUX
+================================ */
+
+.cheveux-menu {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  margin: 30px 0 30px;
+}
+
+/* Boutons principaux */
+.cheveux-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 10px 10px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+}
+
+/* Icône */
+.cheveux-btn span {
+  font-size: 1.8rem;
+  margin-bottom: 6px;
+}
+
+/* Hover / focus */
+.cheveux-btn:hover {
+  transform: translateY(-4px);
+  filter: brightness(1.05);
+  box-shadow: 0 12px 26px rgba(0,0,0,0.18);
+}
+
+/* Click */
+.cheveux-btn:active {
+  transform: scale(0.96);
+}
+
+/* Mobile très petit écran */
+@media (max-width: 400px) {
+  .cheveux-menu {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===============================
+   Mood Capillaire - Boutons Cercle
+================================ */
+.mood-options {
+  display: flex;
+  justify-content: space-around;
+  margin: 12px 0;
+}
+
+.mood-options button {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;          /* Cercle parfait */
+  border: none;
+  cursor: pointer;
+  font-size: 1.4rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Hover & Active */
+.mood-options button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.mood-options button:active {
+  transform: scale(0.95);
+}
+
+/* Couleurs selon le thème */
+
+/* Girly Violet */
+.girlyViolet .mood-options button:nth-child(1) { background: #D7CCE6; color:#4B3050; }
+.girlyViolet .mood-options button:nth-child(2) { background: #E8E6F0; color:#4B3050; }
+.girlyViolet .mood-options button:nth-child(3) { background: #A187AC; color:#FFF; }
+.girlyViolet .mood-options button:nth-child(4) { background: #B39CB5; color:#FFF; }
+.girlyViolet .mood-options button:nth-child(5) { background: #8D7794; color:#FFF; }
+
+/* Clair */
+.clair .mood-options button:nth-child(1) { background: #FFE8B0; color:#7B4F2B; }
+.clair .mood-options button:nth-child(2) { background: #FFD480; color:#7B4F2B; }
+.clair .mood-options button:nth-child(3) { background: #FFF3E0; color:#55624A; }
+.clair .mood-options button:nth-child(4) { background: #A88C66; color:#FFF8E7; }
+.clair .mood-options button:nth-child(5) { background: #C4742C; color:#FFF; }
+
+/* Jungle */
+.jungle .mood-options button:nth-child(1) { background: #A6B98B; color:#2E3A20; }
+.jungle .mood-options button:nth-child(2) { background: #B5C99A; color:#2E3A20; }
+.jungle .mood-options button:nth-child(3) { background: #C2D5AA; color:#2E3A20; }
+.jungle .mood-options button:nth-child(4) { background: #CFE1B9; color:#2E3A20; }
+.jungle .mood-options button:nth-child(5) { background: #DDE7C9; color:#2E3A20; }
+
+/* Coucher de soleil */
+.coucherSoleil .mood-options button:nth-child(1) { background: #FF9A85; color:#5C2C2C; }
+.coucherSoleil .mood-options button:nth-child(2) { background: #FFB39D; color:#fff; }
+.coucherSoleil .mood-options button:nth-child(3) { background: #FFC6AF; color:#5C2C2C; }
+.coucherSoleil .mood-options button:nth-child(4) { background: #E5C6FF; color:#5C2C2C; }
+.coucherSoleil .mood-options button:nth-child(5) { background: #FFDADA; color:#5C2C2C; }
+
+/* Sombre */
+.sombre .mood-options button:nth-child(1) { background: #444; color:#fff; }
+.sombre .mood-options button:nth-child(2) { background: #555; color:#fff; }
+.sombre .mood-options button:nth-child(3) { background: #666; color:#fff; }
+.sombre .mood-options button:nth-child(4) { background: #777; color:#fff; }
+.sombre .mood-options button:nth-child(5) { background: #888; color:#fff; }
+
+
+/* ===============================
+   DASHBOARD CHEVEUX
+================================ */
+
+.cheveux-dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.cheveux-card {
+  padding: 16px;
+  border-radius: 18px;
+  background: var(--bg-card);
+  color: var(--text-card);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.cheveux-card strong {
+  font-size: 1.05rem;
+  color: var(--text-main);
+  margin-bottom: 6px;
+}
+
+.cheveux-card p {
+  font-size: 0.95rem;
+  color: var(--text-card);
+  margin: 2px 0;
+}
+
+/* Hover effet léger */
+.cheveux-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 22px rgba(0,0,0,0.12);
+  transition: all 0.25s ease;
+}

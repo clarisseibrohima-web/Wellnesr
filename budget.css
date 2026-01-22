@@ -1,0 +1,100 @@
+/* ===============================
+   PAGE BUDGET – CSS SPÉCIFIQUE
+   (sans styles de base)
+================================ */
+
+/* Header spécifique Budget */
+header h1 {
+  text-align: center;
+  letter-spacing: 0.5px;
+}
+
+/* Sections Budget : espacement cohérent */
+section.carte {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+/* Titres des sections */
+section.carte h3 {
+  margin-4: 0.3rem;
+  font-weight: 600;
+}
+
+/* Inputs budget alignés */
+section.carte input[type="text"],
+section.carte input[type="number"],
+section.carte input[type="date"],
+section.carte input[type="month"] {
+  width: 100%;
+}
+
+/* Boutons Ajouter */
+section.carte button {
+  margin-top: 0.3rem;
+   background:#4CAF50;
+  color:white;
+}
+
+
+/* Listes (revenus / charges / dépenses) */
+#liste-revenus,
+#liste-charges,
+#liste-depenses {
+  list-style: none;
+  padding: 0;
+  margin-top: 0.5rem;
+}
+
+#liste-revenus li,
+#liste-charges li,
+#liste-depenses li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--accent-soft);
+  padding: 0.4rem 0.6rem;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+/* Résumé */
+#total-revenus,
+#total-charges,
+#total-depenses {
+  font-size: 0.95rem;
+}
+
+#solde-restant {
+  font-size: 1.1rem;
+  color: var(--accent);
+}
+
+/* Séparateurs */
+section.carte hr {
+  border: none;
+  height: 1px;
+  background: var(--border-color);
+  margin: 0.6rem 0;
+}
+
+/* Objectif budget */
+#objectif-info,
+#objectif-message {
+  font-style: italic;
+  font-size: 0.9rem;
+  opacity: 0.85;
+}
+
+/* Canvas du graphique */
+#budgetChart {
+  margin-top: 0.5rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.6);
+}
+
+/* Bouton reset spécifique */
+#reset-budget {
+  margin-top: 0.6rem;
+}

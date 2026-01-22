@@ -1,0 +1,143 @@
+/* ===============================
+   JOURNAL
+================================ */
+.journal-card {
+  background: var(--bg-card, #f9fbf8);
+  border-radius: 14px;
+  padding: 0.8em;
+  font-size: 0.9em;
+  line-height: 1.4;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  position: relative;
+  margin-bottom: 1em;
+}
+
+.journal-card strong {
+  display: block;
+  font-family: 'Montserrat', sans-serif;
+  margin-bottom: 0.3em;
+}
+
+/* Boutons Modifier / Supprimer */
+.journal-card .btn-group {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  display: flex;
+  gap: 4px;
+}
+
+.journal-card .btn-group button {
+  width: 6px;
+  height: 26px;
+  font-size: 0.75em;
+  border-radius: 6px;
+  border: none;
+  color: white;
+  cursor: pointer;
+}
+
+.journal-card .btn-group button.edit { background: #4caf50; }
+.journal-card .btn-group button.delete { background: #f44336; }
+.journal-card .btn-group button:hover { opacity: 0.85; transform: scale(1.05); }
+
+/* ===============================
+   PHOTOS EN GRILLE
+================================ */
+.photo-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(70px, 1fr));
+  gap: 0.4em;
+  margin-top: 0.5em;
+}
+
+.photo-item {
+  position: relative;
+  text-align: center;
+}
+
+.photo-item img {
+  width: 100%;
+  max-height: 50px; /* ← nouvelle taille */
+  object-fit: cover;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.photo-item img:hover { transform: scale(1.05); }
+
+/* Bouton suppression sur photo */
+.photo-item button {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  background: rgba(255,0,0,0.8);
+  border: none;
+  color: #fff;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  font-size: 0.75em;
+  cursor: pointer;
+}
+
+/* ===============================
+   BOUTONS AJOUT / INITIALISER
+================================ */
+button {
+  width: 100%;
+  padding: 0.7em;
+  border-radius: 12px;
+  border: none;
+  font-weight: bold;
+  background: var(--btn-bg, #b266ff);
+  color: var(--btn-text, #fff);
+  cursor: pointer;
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+button:hover { transform: scale(1.05); opacity: 0.9; }
+
+
+/* ===============================
+   VIEWER PHOTO – MINI ZOOM
+================================ */
+
+#photoViewer {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.4); /* plus léger */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+#photoViewer.hidden {
+  display: none;
+}
+
+/* Carte du zoom */
+#photoViewer img {
+  max-width: 520px;      /* 🔽 taille réduite */
+  max-height: 520px;
+  border-radius: 16px;
+  background: white;
+  padding: 8px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+  animation: zoomMini 0.25s ease-out;
+}
+
+/* Animation douce */
+@keyframes zoomMini {
+  from {
+    transform: scale(0.85);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+

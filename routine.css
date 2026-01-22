@@ -1,0 +1,97 @@
+#routineContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1em;
+}
+
+/* Semaine */
+.semaine {
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+  width: 100%;
+  padding: 1.8em;
+}
+
+/* Type de soin */
+.semaine input.soin-type {
+  margin-bottom: 0.9em;
+  padding: 0.5em 0.5em;
+  width: 70%;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.9em;
+}
+
+/* Soins */
+.semaine label.soin {
+  display: flex;
+  align-items: center;
+  gap: 0.5em;
+  padding: 0.3em 0;
+  font-size: 0.85em;
+}
+
+/* Emoji */
+.semaine label.soin .emoji {
+  font-size: 1.2em;
+}
+
+/* Texte soin */
+.semaine label.soin .texte-soin.done {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+/* Checkbox */
+.semaine label.soin input[type="checkbox"] {
+  margin-left: auto;
+  transform: scale(1.2);
+}
+
+/* Jours hydratation */
+.jours-hydratation {
+  display: flex;
+  gap: 0.5em;
+  margin: 0.8em 0;
+  justify-content: space-between;
+}
+
+.jour-btn {
+  flex: 1;
+  height: 36px;
+  border-radius: 10px;
+  border: none;
+  font-weight: bold;
+  background: var(--accent-soft);
+  color: var(--text-main);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.jour-btn.actif {
+  background: var(--accent);
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Notes */
+.semaine textarea {
+  width: 100%;
+  min-height: 50px;
+  padding: 0.5em;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.85em;
+}
+
+/* Motivation */
+.motivation {
+  font-size: 0.88em;
+  font-style: italic;
+  opacity: 0.85;
+  margin-top: 0.5em;
+}
+
+/

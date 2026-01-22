@@ -1,0 +1,438 @@
+/* =========================
+   RESET & BASE
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+  background: var(--bg-body);
+  color: var(--text-main);
+  line-height: 1.5;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+  color: var(--accent);
+}
+
+header, main, section {
+  width: 90%;
+  max-width: 900px;
+  margin: auto;
+}
+
+/* =========================
+   HEADER
+========================= */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  color: var(--text-header);
+  border-radius: 0.75rem;
+  margin-bottom: 2.5rem;
+  top: 0;
+  z-index: 100;
+  
+}
+
+
+
+/* ===============================
+   TITRES DES RUBRIQUES
+================================ */
+
+/* Titres principaux des pages */
+header h1,
+header h2,
+header h3,
+header h4 {
+  color: #ffffff;
+  text-align: center;
+  width: 100%;
+  height: 50px;
+}
+/* Texte normal et boutons */
+body, input, button, textarea, li, p, span {
+  font-family: 'Lora', serif;
+}
+
+/* Titres */
+h1, h2, h3, h4, h5 {
+  font-family: 'Playfair Display', serif;
+}
+/* Texte normal et boutons */
+body, input, button, textarea, li, p, span {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Titres */
+h1, h2, h3, h4, h5 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+}
+/* =========================
+   CARTES & SECTIONS
+========================= */
+.carte {
+  background-color: var(--bg-card);
+  color: var(--text-card);
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  border: 1px solid var(--border-color);
+}
+
+/* ===============================
+   BOUTONS INIT / RESET
+================================ */
+
+.btn-init {
+  background-color: transparent;
+  color: var(--accent);
+  border: 2px dashed var(--accent);
+  border-radius: 12px;
+  padding: 0.6rem 1rem;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: 
+    background-color 0.2s ease,
+    color 0.2s ease,
+    transform 0.1s ease;
+}
+
+/* Hover */
+.btn-init:hover {
+  background-color: var(--accent-soft);
+  color: var(--text-main);
+}
+
+/* Active */
+.btn-init:active {
+  transform: scale(0.97);
+}
+
+/* ===============================
+   BOUTONS PAR DÉFAUT (globaux)
+================================ */
+
+button {
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  border: none;
+  border-radius: 14px;
+  padding: 0.7rem 1.2rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: 
+    background-color 0.2s ease,
+    transform 0.1s ease,
+    box-shadow 0.2s ease;
+}
+
+/* Hover */
+button:hover {
+  background-color: var(--accent);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+/* Active */
+button:active {
+  transform: scale(0.97);
+}
+
+
+/* ===============================
+   BOUTON ACCUEIL – COULEURS INVERSÉES
+================================ */
+
+.back-btn {
+  color: var(--btn-bg);
+  padding: 2px 2px;
+  border-radius: 10px;
+  font-weight: 400;
+  text-decoration: none;
+  transition: all 0.25s ease;
+  
+}
+
+/* Hover élégant */
+.back-btn:hover {
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+}
+/* =========================
+   INPUTS, SELECT, TEXTAREA
+========================= */
+input, select, textarea {
+  width: 100%;
+  padding: 0.5rem;
+  margin: 0.3rem 0 0.8rem 0;
+  border-radius: 0.5rem;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-card);
+  color: var(--text-card);
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* ===============================
+   Barre de progression
+================================ */
+
+/* Conteneur général */
+.progress-bar-bg {
+  width: 100%;
+  height: 20px;width: 100%;
+  height: 20px;
+  border-radius: 12px;
+  background-color: rgba(0,0,0,0.1); /* couleur de fond neutre */
+  overflow: hidden;
+  margin: 8px 0;
+}
+
+/* Remplissage */
+.progress-bar-fill, challenge-progress {
+  height: 100%;
+  width: 0%;
+  border-radius: 12px;
+  transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+/* -------------------------------
+   Couleurs par thème
+--------------------------------- */
+
+/* Girly Violet */
+.girlyViolet .progress-bar-fill {
+  background: linear-gradient(90deg, #A187AC, #B39CB5);
+}
+
+/* Clair */
+.clair .progress-bar-fill {
+  background: linear-gradient(90deg, #FFD480, #C4742C);
+}
+
+/* Jungle */
+.jungle .progress-bar-fill {
+  background: linear-gradient(90deg, #A6B98B, #CFE1B9);
+}
+
+/* Coucher de soleil */
+.coucherSoleil .progress-bar-fill {
+  background: linear-gradient(90deg, #FF9A85, #E5C6FF);
+}
+
+/* Sombre */
+.sombre .progress-bar-fill {
+  background: linear-gradient(90deg, #666, #888);
+}
+/* =========================
+   OVERLAY / FOCUS
+========================= */
+.focus-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 200;
+}
+
+.focus-container {
+  background-color: var(--bg-card);
+  padding: 2rem;
+  border-radius: 1rem;
+  width: 90%;
+  max-width: 500px;
+  text-align: center;
+}
+
+/* =========================
+   TOGGLES / SWITCH
+========================= */
+.switch {
+  position: relative;
+  display: inline-block;
+  width: 50px;
+  height: 24px;
+}
+
+.switch input { display: none; }
+
+.slider {
+  position: absolute;
+  cursor: pointer;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: var(--border-color);
+  transition: 0.4s;
+  border-radius: 24px;
+}
+
+.slider:before {
+  position: absolute;
+  content: "";
+  height: 18px; width: 18px;
+  left: 3px; bottom: 3px;
+  background-color: var(--btn-bg);
+  transition: 0.4s;
+  border-radius: 50%;
+}
+
+input:checked + .slider {
+  background-color: var(--accent);
+}
+
+input:checked + .slider:before {
+  transform: translateX(26px);
+}
+
+/* =========================
+   RUTINES / ORGANISATION
+========================= */
+.jours-hydratation {
+  display: flex;
+  gap: 0.3rem;
+  margin-bottom: 0.8rem;
+}
+
+.jour-btn {
+  flex: 1;
+  padding: 0.5rem 0;
+  border-radius: 0.5rem;
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  font-weight: bold;
+}
+
+.jour-btn.active {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+/* =========================
+   CITATIONS / TEXTES MOTIVANTS
+========================= */
+.motivation, #citation-box p {
+  font-style: italic;
+  color: var(--text-card);
+  margin: 0.3rem 0;
+}
+/* Boutons Home Today */
+.home-menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.home-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 10px 20px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+}
+
+.home-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+/* Tâches du jour */
+#todayTasks {
+  list-style: none;
+  padding: 0;
+  margin: 20px auto;
+  max-width: 500px;
+}
+
+#todayTasks li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  background-color: var(--bg-card);
+  color: var(--text-card);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+#todayTasks li button {
+  background-color: var(--btn-bg);
+  color: var(--btn-text);
+  border: none;
+  padding: 5px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#todayTasks li button:hover {
+  opacity: 0.9;
+}
+
+/* Overlay Focus */
+.focus-overlay {
+  position: fixed;
+  top:0; left:0; width:100%; height:100%;
+  background: rgba(0,0,0,0.7);
+  display: flex; justify-content: center; align-items: center;
+  z-index: 1000;
+}
+
+.focus-container {
+  background: var(--bg-card);
+  padding: 2rem;
+  border-radius: 1rem;
+  text-align: center;
+  width: 300px;
+  animation: zoomIn 0.3s ease-out;
+}
+
+.focus-timer-circle {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 6px solid var(--accent);
+  margin: 1rem auto;
+  display: flex; justify-content:center; align-items:center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: var(--text-main);
+}
+
+.focus-actions button{
+  margin: 0.3rem;
+}
+
+@keyframes zoomIn{
+  from {transform: scale(0);}
+  to {transform: scale(1);}
+}
+
+.hidden{
+  display:none !important;
+}

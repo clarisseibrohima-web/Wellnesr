@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>💛 Today - Wellnest</title>
+<link rel="stylesheet" href="style/style.css">
+<link rel="stylesheet" href="style/theme.css">
+<link rel="stylesheet" href="style/today.css">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#6C63FF">
+</head>
+<body>
+
+<header>
+  <h1>💛 Today</h1>
+</header>
+
+<main>
+  <!-- Widget résumé -->
+  <section class="carte" id="widget-summary-container">
+    <h2>📊 Résumé</h2>
+    <p id="widget-summary">📝 0/0 tâches complétées aujourd'hui</p>
+  </section>
+
+  <!-- Menu navigation -->
+  <section class="home-menu">
+    <a href="sante.html" class="home-btn"><span>🩺</span> Santé</a>
+    <a href="organisation.html" class="home-btn"><span>📋</span> Organisation</a>
+    <a href="budget.html" class="home-btn"><span>💰</span> Budget</a>
+    <a href="cheveux.html" class="home-btn"><span>💇🏾‍♀️</span> Cheveux</a>
+    <a href="settings.html" class="home-btn"><span>⚙️</span> Paramètres</a>
+  </section>
+
+  <!-- Routine en cours -->
+  <section class="carte">
+    <h2>⏳ Routine en cours</h2>
+    <div id="active-routine"><p>Aucune routine en cours.</p></div>
+    <button id="resetHistoryBtn" class="btn-init">♻️ Réinitialiser l'historique des routines</button>
+  </section>
+
+  <!-- Tâches du jour -->
+  <section class="carte">
+    <h2>📋 Tâches du jour</h2>
+    <ul id="todayTasks"><li>Aucune tâche pour aujourd'hui.</li></ul>
+    <button id="resetApp" class="btn-init">🔥 Réinitialiser toutes les données</button>
+  </section>
+
+  <!-- Historique des routines -->
+  <section class="carte">
+    <h2>📚 Historique des routines</h2>
+    <ul id="routine-history"><li>Aucune routine trouvée.</li></ul>
+  </section>
+</main>
+
+<!-- FOCUS GLOBAL -->
+<div id="focus-overlay" class="focus-overlay hidden">
+  <div class="focus-container carte">
+    <h2 id="focus-title">Tâche en cours</h2>
+    <p id="focus-message">Reste concentré ! 💪</p>
+    <div id="focus-timer-circle">
+      <span id="focus-time">00:00</span>
+    </div>
+    <div class="focus-actions">
+      <button id="focus-done" class="btn-primary">✔ Terminé</button>
+      <button id="focus-skip" class="btn-init">⏭ Passer</button>
+      <button id="focus-cancel" class="btn-init">✖ Quitter</button>
+    </div>
+  </div>
+</div>
+
+<script src="js/today.js" defer></script>
+<script src="js/theme.js"></script>
+  <script src="js/main.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-messaging-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

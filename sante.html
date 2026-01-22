@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🩺 Santé - Wellnest</title>
+
+  <!-- Police globale Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="style/theme.css">
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#6C63FF">
+</head>
+<body>
+
+<header>
+  <h1>🩺 Santé</h1>
+  <a href="today.html" class="back-btn">⬅️ Retour</a>
+</header>
+
+<main>
+
+  <!-- 💧 Hydratation -->
+  <section class="carte">
+    <h3>💧 Hydratation</h3>
+    <p id="hydration-text">0 / 8 verres</p>
+    <div class="progress-bar-bg">
+      <div class="progress-bar-fill" id="hydration-progress"></div>
+    </div>
+    <div class="hydration-controls">
+      <button id="add-water">+ 1 verre</button>
+      <button id="remove-water">- 1 verre</button>
+      <input type="number" id="hydration-goal" min="1" placeholder="Objectif verres">
+      <button id="save-hydration-goal">Définir l’objectif</button>
+    </div>
+  </section>
+
+  <!-- 🏃‍♀️ Activité -->
+  <section class="carte">
+    <h3>🏃‍♀️ Activité</h3>
+    <input type="text" id="activity-name" placeholder="Activité">
+    <input type="number" id="activity-time" placeholder="Minutes">
+    <button id="add-activity">Ajouter</button>
+    <ul id="activity-list"></ul>
+  </section>
+
+  <!-- ⚖️ Suivi du poids -->
+  <section class="carte">
+    <h3>⚖️ Suivi du poids</h3>
+    <input type="number" id="weight-value" placeholder="Poids actuel (kg)">
+    <button id="add-weight">Ajouter</button>
+    <input type="number" id="weight-goal" placeholder="Objectif (kg)">
+    <button id="save-weight-goal">Définir objectif</button>
+    <button id="reset-weights">Réinitialiser suivi poids</button>
+    <div class="progress-bar-bg">
+      <div class="progress-bar-fill" id="weight-progress"></div>
+    </div>
+    <p id="weight-motivation"></p>
+    <ul id="weight-list"></ul>
+  </section>
+
+  <!-- 🍭 Challenge -->
+  <section class="carte">
+    <h3>🍭 Challenge</h3>
+    <input type="text" id="challenge-name" placeholder="Nom du challenge">
+    <input type="number" id="challenge-days" placeholder="Durée (jours)">
+    <button id="start-challenge">Démarrer</button>
+    <div id="challenge-active" style="display:none">
+      <p>📌 <strong id="challenge-title"></strong></p>
+      <p>Durée : <span id="challenge-duration"></span> jours</p>
+      <p>Jours validés : <span id="challenge-done-count"></span></p>
+      <input type="range" id="challenge-progress" min="0" max="0" value="0">
+      <button id="challenge-done">✔ Aujourd’hui réussi</button>
+      <button id="reset-challenge">🔄 Réinitialiser challenge</button>
+    </div>
+  </section>
+
+</main>
+
+<!-- Scripts à la fin pour PWA + Firebase + fonctionnalités -->
+<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-messaging-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/theme.js"></script>
+<script type="module" src="js/sante.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

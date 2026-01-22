@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>💇🏾‍♀️ Cheveux</title>
+  
+<!-- Police globale Inter -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="style/theme.css">
+  <link rel="stylesheet" href="style/cheveux.css">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#6C63FF">
+</head>
+<body>
+
+<header>
+  <h1>💇🏾‍♀️ Cheveux</h1>
+  <a href="today.html" class="back-btn">⬅️</a>
+</header>
+
+<!-- ===== Menu ===== -->
+<section class="cheveux-menu">
+  <a href="journal.html" class="cheveux-btn"><span>📗</span> Journal</a>
+  <a href="routine.html" class="cheveux-btn"><span>✨</span> Routine</a>
+  <a href="conseils.html" class="cheveux-btn"><span>💡</span> Conseils</a>
+</section>
+
+<!-- ===== Dashboard ===== -->
+<section class="cheveux-dashboard">
+  <div class="cheveux-card carte" id="depuisSoins">
+    <strong>🗓️ Depuis :</strong>
+    <p>—</p>
+  </div>
+
+  <div class="cheveux-card carte" id="entreesJournal">
+    <strong>📘 Entrées journal :</strong>
+    <p>—</p>
+  </div>
+
+  <div class="cheveux-card carte" id="derniereRoutine">
+    <strong>🧴 Dernière routine :</strong>
+    <p>—</p>
+  </div>
+</section>
+
+    <section class="carte">
+  <h3>✨ Routine du jour</h3>
+  <ul id="routineDuJour"></ul>
+</section>
+<!-- ===== Progression ===== -->
+<section class="carte">
+  <h3>📊 Progression routine</h3>
+  <div class="progress-bar-bg">
+    <div class="progress-bar-fill" id="progressionBar"></div>
+  </div>
+  <p id="progressionText"></p>
+</section>
+
+<!-- ===== Citation ===== -->
+<section class="carte">
+  <p id="citation"></p>
+</section>
+
+<!-- ===== Mood ===== -->
+<section class="carte">
+  <h3>🌺 Mood capillaire</h3>
+
+  <div class="mood-options">
+    <button data-mood="🥰">🥰</button>
+    <button data-mood="😊">😊</button>
+    <button data-mood="😐">😐</button>
+    <button data-mood="😩">😩</button>
+    <button data-mood="😭">😭</button>
+  </div>
+
+  <p id="moodResult"></p>
+
+  <h4>📅 Historique</h4>
+  <div id="moodHistorique"></div>
+</section>
+
+<!-- ===== Diagnostic ===== -->
+<section class="carte">
+  <h3>🧪 Diagnostic cheveux</h3>
+  <div id="quizContainer"></div>
+  <div id="conseilsContainer"></div>
+</section>
+
+<script src="js/cheveux.js" defer></script>
+<script src="js/theme.js" defer></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

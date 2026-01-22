@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📜 Historique des Routines</title>
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="style/theme.css">
+  <link rel="stylesheet" href="style/routine-history.css">
+</head>
+<body>
+
+  <header class="carte">
+    <h1>📜 Historique des Routines</h1>
+    <a href="today.html" class="back-btn">⬅️ Retour</a>
+  </header>
+
+  <main class="carte">
+    <section>
+      <label for="filter-date">Filtrer par :</label>
+      <select id="filter-date">
+        <option value="all">Tout</option>
+        <option value="today">Aujourd'hui</option>
+        <option value="week">Cette semaine</option>
+        <option value="month">Ce mois</option>
+      </select>
+    </section>
+
+    <section>
+      <ul id="routine-history-list"></ul>
+    </section>
+  </main>
+
+  <script src="js/routine-history.js" defer></script>
+</body>
+</html>

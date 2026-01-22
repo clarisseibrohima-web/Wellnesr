@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>✨ Créer Routine - Wellnest</title>
+
+<!-- Police globale Poppins -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- CSS -->
+<link rel="stylesheet" href="style/style.css">
+<link rel="stylesheet" href="style/theme.css">
+<link rel="stylesheet" href="style/routine-create.css">
+
+<!-- PWA -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#6C63FF">
+</head>
+<body>
+
+<header>
+  <h1>✨ Créer ta Routine</h1>
+  <a href="organisation.html" class="back-btn">⬅️ Retour</a>
+</header>
+
+<main>
+
+  <!-- 📌 Nom de la routine -->
+  <section class="carte">
+    <h3>📌 Nom de la routine</h3>
+    <input type="text" id="routine-name" placeholder="Nom de la routine">
+  </section>
+
+  <!-- 📝 Sélection des tâches -->
+  <section class="carte">
+    <h3>📝 Sélectionner les tâches</h3>
+    <ul id="available-tasks"></ul>
+  </section>
+
+  <!-- ⏰ Heure de début -->
+  <section class="carte">
+    <h3>⏰ Heure de début</h3>
+    <input type="time" id="routine-start-time">
+  </section>
+
+  <!-- 🔁 Répétition et jours -->
+  <section class="carte">
+    <h3>🔁 Répétition (optionnel)</h3>
+
+    <label>
+      <span>Nombre de fois / Intervalle :</span>
+      <input type="number" id="repeat-count" min="1" placeholder="Ex : 2">
+    </label>
+
+    <label>
+      <span>Intervalle :</span>
+      <select id="repeat-interval">
+        <option value="hours">Toutes les X heures (pour boire de l’eau)</option>
+        <option value="days">Jours</option>
+        <option value="weeks">Semaines</option>
+        <option value="months">Mois</option>
+      </select>
+    </label>
+
+    <label>
+      <span>À partir de :</span>
+      <input type="time" id="repeat-from" placeholder="08:00">
+    </label>
+
+    <p id="repeat-visual-hint" class="repeat-hint hidden">
+      🔁 Répétition : <strong>Tous les jours</strong>
+    </p>
+    
+    <h4>🗓️ Sélection des jours (pour répétition journalière/hebdomadaire)</h4>
+    <div id="repeat-days" class="day-selector">
+      <button class="day-btn" data-day="L">L</button>
+      <button class="day-btn" data-day="M">M</button>
+      <button class="day-btn" data-day="M2">M</button>
+      <button class="day-btn" data-day="J">J</button>
+      <button class="day-btn" data-day="V">V</button>
+      <button class="day-btn" data-day="S">S</button>
+      <button class="day-btn" data-day="D">D</button>
+    </div>
+  </section>
+
+  <!-- Actions -->
+  <section class="carte actions">
+    <button id="create-routine-btn" class="btn-primary">Créer la routine</button>
+    <button id="resetApp" class="btn-init">Réinitialiser</button>
+  </section>
+
+  <!-- 📜 Liste des routines créées -->
+  <section class="carte">
+    <h3>📜 Routines créées</h3>
+    <ul id="created-routines-list"></ul>
+  </section>
+
+</main>
+
+<!-- Scripts à la fin pour PWA + Firebase + fonctionnalités -->
+<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-messaging-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/routine-create.js" defer></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

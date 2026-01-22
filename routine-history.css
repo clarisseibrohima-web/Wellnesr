@@ -1,0 +1,27 @@
+.routine-entry {
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  background-color: #fffbe6;
+}
+
+.routine-entry .status {
+  font-weight: bold;
+  margin-left: 5px;
+}
+
+.routine-entry .motivation {
+  font-style: italic;
+  color: #2e7d32;
+}
+
+.task-list {
+  margin-top: 5px;
+  padding-left: 20px;
+}
+
+.task-list li {
+  list-style: disc;
+  margin: 2px 0;
+}

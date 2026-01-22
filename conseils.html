@@ -1,0 +1,71 @@
+.<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conseils Capillaires</title>
+  
+  <!-- Police globale Inter -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/theme.css">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#6C63FF">
+</head>
+<body>
+
+<header>
+    <a href="cheveux.html" class="back-btn">⬅️</a>
+  <h2>🌺 Conseils Capillaires</h1>
+</header>
+
+<!-- ===== CONSEIL DU JOUR ===== -->
+<section class="carte">
+  <h3>💡 Conseil du jour</h3>
+  <div id="conseilDuJour"></div>
+  <button id="nouveauConseil">Obtenir un conseil aléatoire</button>
+</section>
+
+<!-- ===== ARTICLE DU JOUR ===== -->
+<section class="carte">
+  <h3>📝 Article capillaire</h3>
+  <div id="articleDuJour"></div>
+  <button id="nouvelArticle">Obtenir un article aléatoire</button>
+</section>
+
+  <!-- ===== QUIZ ===== -->
+  
+  <section class="carte" id="quizSection">
+  <h3>🧪 Quiz cheveux 4c</h3>
+  <div id="quizContainer"></div>
+  <button id="resetQuiz" style="margin-top:10px;">🔄 Refaire le quiz</button>
+  <div id="quizResult"></div>
+</section>
+  
+<!-- ===== GLOSSAIRE ===== -->
+<section class="carte">
+  <h3>📖 Glossaire</h3>
+
+  <input 
+    type="text" 
+    id="rechercheGlossaire" 
+    placeholder="Rechercher un terme..."
+  >
+
+  <h4>Terme du jour</h4>
+  <div id="termeDuJour"></div>
+
+  <div id="listeGlossaire"></div>
+</section>
+
+
+<script src="js/conseils_articles_glossaire.js"></script>
+<script src="js/theme.js"></script>
+ <script src="js/quiz.js" defer></script>
+  <script src="js/main.js"></script>
+  
+</body>
+</html>

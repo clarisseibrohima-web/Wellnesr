@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang=<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journal capillaire</title>
+  
+  <!-- Police globale Inter -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="style/journal.css">
+    <link rel="stylesheet" href="style/theme.css">
+  <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#6C63FF">
+</head>
+<body>
+
+<header>
+  <section>
+    <h1>📗🍃 Journal capillaire</h1>
+      <a href="cheveux.html" class="back-btn">⬅️</a>
+
+  </section>
+</header>
+
+<section class="carte">
+  <h3>📝 Journal du jour</h3>
+
+  <select id="etatCheveux">
+    <option value="">État des cheveux</option>
+    <option>Hydratés</option>
+    <option>Secs</option>
+    <option>Cassants</option>
+    <option>Définis</option>
+  </select>
+
+  <input id="produitsJournal" type="text" placeholder="Produits utilisés (optionnel)">
+  <textarea id="noteJournal" placeholder="Notes / ressentis"></textarea>
+  <input type="file" id="photoInput" accept="image/jpeg, image/png, image/heic" multiple>
+
+  <div class="journal-actions">
+    <button id="btnAdd">➕ Ajouter</button>
+    <button id="initJournal" class="btn-init">🗑️ Initialiser le journal</button>
+  </div>
+
+  <!-- LISTE DES ENTRÉES -->
+  <div id="journalList"></div>
+</section>
+
+
+
+<!-- VIEWER PHOTO (ZOOM) -->
+<div id="photoViewer" class="hidden">
+  <img id="photoViewerImg" src="">
+</div>
+
+ <script src="js/theme.js"></script>
+<script src="https://unpkg.com/heic2any/dist/heic2any.min.js"></script>
+<script src="js/journal.js"></script>
+<script src="js/main.js"></script>
+  
+</body>

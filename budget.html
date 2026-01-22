@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>💰 Budget - Wellnest</title>
+
+  <!-- Police globale Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style/style.css">
+  <link rel="stylesheet" href="style/theme.css">
+
+  <!-- PWA -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#6C63FF">
+</head>
+<body>
+
+<header>
+  <h1>💰 Budget</h1>
+  <a href="today.html" class="back-btn">⬅️ Retour</a>
+</header>
+
+<main>
+
+  <!-- 💰 Revenus -->
+  <section class="carte">
+    <h3>💰 Revenus</h3>
+    <input id="revenu-nom" placeholder="Nom">
+    <input id="revenu-montant" type="number" placeholder="Montant">
+    <input id="revenu-date" type="date">
+    <button id="add-revenu">Ajouter</button>
+    <ul id="liste-revenus"></ul>
+  </section>
+
+  <!-- 💳 Charges fixes -->
+  <section class="carte">
+    <h3>💳 Charges fixes</h3>
+    <input id="charge-nom" placeholder="Nom">
+    <input id="charge-montant" type="number" placeholder="Montant">
+    <button id="add-charge">Ajouter</button>
+    <ul id="liste-charges"></ul>
+  </section>
+
+  <!-- 🛒 Dépenses -->
+  <section class="carte">
+    <h3>🛒 Dépenses</h3>
+    <input id="depense-nom" placeholder="Nom">
+    <input id="depense-montant" type="number" placeholder="Montant">
+    <input id="depense-date" type="date">
+    <button id="add-depense">Ajouter</button>
+    <ul id="liste-depenses"></ul>
+  </section>
+
+  <!-- 🎯 Objectif d’épargne -->
+  <section class="carte">
+    <h3>🎯 Objectif d’épargne</h3>
+    <input id="objectif-budget" type="number" placeholder="Montant objectif">
+    <button id="save-objectif">Définir l’objectif</button>
+    <p id="objectif-info"></p>
+  </section>
+
+  <!-- 📊 Résumé -->
+  <section class="carte">
+    <h3>📊 Résumé</h3>
+
+    <label>📅 Mois</label>
+    <input type="month" id="filter-month">
+
+    <p id="total-revenus">Total revenus : 0 €</p>
+    <p id="total-charges">Total charges : 0 €</p>
+    <p id="total-depenses">Total dépenses : 0 €</p>
+    <p><strong id="solde-restant">Solde : 0 €</strong></p>
+
+    <hr>
+
+    <canvas id="budgetChart" height="200"></canvas>
+
+    <button id="reset-budget" class="btn-init">🧹 Réinitialiser le budget</button>
+  </section>
+
+</main>
+
+<!-- Scripts à la fin, dans cet ordre -->
+<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-messaging-compat.js"></script>
+<script src="js/firebase-config.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/budget.js"></script>
+<script src="js/main.js"></script>
+
+</body>
+</html>

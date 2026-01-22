@@ -1,0 +1,136 @@
+/* ===============================
+   THÈMES CHICS ET DOUX
+================================ */
+
+/* -------------------------------
+   Thème Girly Violet - chic et doux
+--------------------------------- */
+.girlyViolet {
+  /* Fond global en dégradé violet → rose pastel */
+  --bg-body: linear-gradient(to bottom, #E8E6F0, #D7CCE6); /* violet clair vers lilas doux */
+
+  /* Cartes et sections */
+  --bg-card: rgba(218,203,232,0.9); /* cartes lilas clair transparentes */
+  --bg-header: rgba(163,135,172,0.9); /* header légèrement plus foncé */
+  --bg-nav: rgba(179,156,181,0.85);  /* nav violet doux et semi-transparent */
+
+  /* Textes */
+  --text-main: #4B3050;     /* texte principal violet foncé mais doux */
+  --text-card: #5C4170;     /* texte sur cartes */
+  --text-header: #3F2C4B;   /* texte du header */
+
+  /* Boutons */
+  --btn-bg: #A187AC;        /* bouton lilas pour contraster avec le fond */
+  --btn-text: #FFF;         /* texte blanc pour lisibilité */
+
+  /* Accent et icônes */
+  --accent: #B39CB5;        /* accent doux pour survol ou éléments actifs */
+  --accent-soft: rgba(179,156,181,0.3); /* accent doux transparent */
+  --icon-color: #8D7794;    /* icônes violet-gris */
+  --border-color: #F0DAE1;  /* bordures douces */
+}
+
+/* -------------------------------
+   Thème Clair - doux et chic
+--------------------------------- */
+.clair {
+  /* Fond global */
+  --bg-body: #FFE8B0;        /* couleur très claire, rappel soleil doux */
+  
+  /* Cartes et sections */
+  --bg-card: #FFF3E0;        /* beige très doux pour les cartes */
+  --bg-header: #FFD480;      /* header plus foncé pour contraste mais doux */
+  --bg-nav: rgba(255,232,176,0.9);  /* navigation semi-transparente */
+
+  /* Textes */
+  --text-main: #7B4F2B;       /* CHESTNUT clair : texte principal */
+  --text-card: #55624A;       /* PINE TREE foncé mais doux pour les cartes */
+  --text-header: #7B4F2B;     /* texte header */
+
+  /* Boutons */
+  --btn-bg: #A88C66;          /* ton brun doux pour les boutons */
+  --btn-text: #FFF8E7;        /* texte clair sur boutons pour contraste chaud/foncé */
+
+  /* Accent et décoration */
+  --accent: #C4742C;          /* PUMPRIN : accent sur liens ou hover */
+  --accent-soft: rgba(196,116,44,0.2);
+  --icon-color: #7B4F2B;      /* icônes */
+  --border-color: #A88C66;    /* bordures */
+}
+/* -------------------------------
+   Thème Jungle (vert doux, chic)
+--------------------------------- */
+.jungle {
+  /* Fond global avec dégradé léger du vert moyen au vert très clair */
+  --bg-body: linear-gradient(to bottom, #A6B98B, #B5C99A, #C2D5AA, #CFE1B9);
+
+  /* Cartes et sections */
+  --bg-card: rgba(255, 255, 255, 0.9);      /* cartes blanches légèrement transparentes */
+  --bg-header: rgba(240, 245, 235, 0.95);   /* header clair et doux */
+  --bg-nav: rgba(200, 220, 190, 0.85);      /* nav semi-transparente */
+
+  /* Textes */
+  --text-main: #2E3A20;     /* texte principal sombre mais doux */
+  --text-card: #2B3720;     /* texte des cartes */
+  --text-header: #1F2815;   /* texte du header */
+
+  /* Boutons */
+  --btn-bg: #B5C99A;        /* couleur des boutons pour ressortir du fond */
+  --btn-text: #fff;         /* texte des boutons */
+
+  /* Accent et icônes */
+  --accent: #C2D5AA;        /* couleur pour éléments actifs */
+  --accent-soft: rgba(194, 213, 170, 0.3); /* accent doux pour survol ou shadow */
+  --icon-color: #2E3A20;    /* icônes couleur foncée douce */
+  --border-color: #A6B98B;  /* bordures pour harmoniser */
+}
+  
+/* -------------------------------
+   Thème Coucher de soleil (sunset) - version plus claire
+--------------------------------- */
+.coucherSoleil {
+  /* Fond global avec dégradé doux éclairci du rouge/orange au violet */
+  --bg-body: linear-gradient(to bottom, #FF9A85, #FFB39D, #FFC6AF, #E5C6FF);
+
+  /* Cartes et sections */
+  --bg-card: rgba(255, 255, 255, 0.95);    /* cartes claires pour lisibilité */
+  --bg-header: rgba(255, 245, 240, 0.95);  /* header doux */
+  --bg-nav: rgba(255, 200, 170, 0.85);     /* nav semi-transparente pour harmonie */
+
+  /* Textes */
+  --text-main: #5C2C2C;     /* texte principal brun doux */
+  --text-card: #4A1F1F;     /* texte des cartes */
+  --text-header: #3A1A1A;   /* texte du header */
+
+  /* Boutons */
+  --btn-bg: #FFB39D;        /* couleur des boutons pour ressortir du fond */
+  --btn-text: #fff;         /* texte des boutons */
+
+  /* Accent et icônes */
+  --accent: #FFC6AF;        /* couleur pour éléments actifs */
+  --accent-soft: rgba(255, 198, 175, 0.3); /* accent doux pour hover ou shadow */
+  --icon-color: #5C2C2C;    /* icônes couleur foncée */
+  --border-color: #FFB39D;  /* bordures pour harmoniser */
+}
+
+/* -------------------------------
+   Thème Sombre (noir élégant)
+--------------------------------- */
+.sombre {
+  --bg-body: linear-gradient(to bottom, #1e1e1e, #121212);
+  --bg-card: rgba(30,30,30,0.95);
+  --bg-header: rgba(40,40,40,0.9);
+  --bg-nav: rgba(60,60,60,0.8);
+
+  --text-main: #eee;
+  --text-card: #ddd;
+  --text-header: #fff;
+
+  --btn-bg: #444;
+  --btn-text: #fff;
+
+  --accent: #888;
+  --accent-soft: rgba(136,136,136,0.3);
+  --icon-color: #ccc;
+  --border-color: #555;
+}
